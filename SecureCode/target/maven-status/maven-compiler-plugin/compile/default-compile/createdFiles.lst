@@ -1,0 +1,8 @@
+com\mycompany\securecode\SecureCode.class
+com\mycompany\securecode\semantico\Regra.class
+com\mycompany\securecode\lexico\Token.class
+com\mycompany\securecode\sintatico\Parser.class
+com\mycompany\securecode\semantico\TabelaSimbolos.class
+com\mycompany\securecode\lexico\TipoToken.class
+com\mycompany\securecode\lexico\Scanner.class
+com\mycompany\securecode\semantico\AnalisadorEstatico.class
